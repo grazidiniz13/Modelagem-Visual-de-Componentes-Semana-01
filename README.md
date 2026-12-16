@@ -4,9 +4,9 @@ Modelagem visual de alto nível (sem código) representando a arquitetura de com
 
 ## Diagrama de Componentes
 
-![Diagrama de Componentes UML - iFood](ifood-componentes.png)
+![Diagrama de Componentes UML - iFood](DIAGRAMA-IFOOD.jpeg)
 
-> 📄 **Versão em documento:** [Clique aqui para visualizar ou baixar o diagrama em PDF](ifood-componentes.pdf)
+> 📄 **Versão em documento:** [Clique aqui para visualizar ou baixar o diagrama em PDF](DIAGRAMA-IFOOD.jpeg)
 
 ---
 
